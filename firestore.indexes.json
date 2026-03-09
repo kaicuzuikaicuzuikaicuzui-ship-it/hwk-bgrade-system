@@ -1,0 +1,38 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "bgrade_entries",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "date", "order": "DESCENDING" },
+        { "fieldPath": "building", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "bgrade_entries",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "year", "order": "ASCENDING" },
+        { "fieldPath": "month", "order": "ASCENDING" },
+        { "fieldPath": "building", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "bgrade_entries",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "defectNo", "order": "ASCENDING" },
+        { "fieldPath": "date", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "daily_scans",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "date", "order": "DESCENDING" },
+        { "fieldPath": "building", "order": "ASCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}
